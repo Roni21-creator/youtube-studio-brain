@@ -2,7 +2,7 @@
 
 - Zamanlanmış görev id: trig_01TMAfXxDQwjksk7gkXL2pg4
 - Zaman: her cumartesi 09:40 (Europe/Berlin)
-- Son güncelleme: 12.12.2026 (16.12.2026 yedeklendi, değiştirilmedi)
+- Son güncelleme: 16.12.2026 (5. adıma eleme kuralı eklendi)
 
 ## Talimat
 
@@ -30,7 +30,7 @@ HER HAFTA ADIMLAR:
 2. Hata ayıklama: Kurulum listesindeki her aracı yeniden kontrol et: fiyat veya lisans değişti mi, güvenlik sorunu çıktı mı, daha iyi bir alternatif çıktı mı, proje terk edildi mi. Bozulanları listeden çıkar veya düşür, nedenini yaz. Geçen haftaki raporda yanlış veya abartılı bir şey söylendiyse düzelt ve açıkça belirt.
 3. TEKNİK BOŞLUK DENETİMİ (her hafta, araç aramasından ÖNCE): Önce sor: "Bir belgesel ya da film teknik olarak baştan sona neye ihtiyaç duyar?" Şu zinciri kullan: hikâye ve metin -> görsel dil (plan ölçeği, açı, kamera hareketi, lens, ışık, renk, kompozisyon) -> süreklilik ve tutarlılık (karakter/mekân sayfaları, 180 derece, eksen) -> AI üretim tekniği (prompt yazımı, referans görseller, kamera kontrolü, video-to-video, upscale, titreme giderme) -> kurgu (tempo, geçişler, J/L kesme, montaj türleri) -> ses (dublaj, efekt, ambiyans, müzik, miks, ses tasarımı) -> renk düzenleme -> yayın (Shorts kesitleri, kapak, başlık, YouTube politikası). Her halkayı Sinematografi Teknikleri Rehberi'yle ve proje belgeleriyle karşılaştır, eksik olan EN ÖNEMLİ 1-2 konuyu bul. İçerik üreticilerin ve AI film yapımcılarının bu hafta paylaştığı teknik listeleri de tara (ör. "AI filmmaker lighting/camera/editing techniques"). Eksik konuyu rehbere yeni bölüm ya da tablo satırı olarak ekle: terim (İngilizce prompt terimi), ne yapar, ne hissettirir, The ChronoSophia için gerekli mi. Tanımları güvenilir kaynaktan (StudioBinder, American Cinematographer, ders notları vb.) doğrula.
 4. Araç keşfi: Web'de son haftaların gelişmelerini ara: yeni sürümler, içerik üreticilerin gerçekten kullandığı araçlar ve iş akışları, Claude skill dizinleri (skills.sh, tessl.io gibi), GitHub'da yükselen projeler. Sadece araç değil, daha iyi çalışma yöntemleri de ara (ör. kurgu iş akışları, hatalardan öğrenme sistemleri).
-5. Her aday için doğrula: gerçek mi, kim yapıyor; fiyat ve lisans (resmî sayfadan; AB kısıtı dahil); güvenlik ve veri riski; Roni'nin kullanımına uyuyor mu (Claude iOS uygulaması + Windows laptop, kodlamada başlangıç seviyesi); bağımsız değerlendirme mi var yoksa sadece üretici iddiası mı. Reklamları ve "bedava sınırsız" vaatlerini ayıkla. Birden çok site aynı haberi tekrarlıyorsa bağımsız kanıt sayma.
+5. Her aday için doğrula: gerçek mi, kim yapıyor; fiyat ve lisans (resmî sayfadan; AB kısıtı dahil); güvenlik ve veri riski; Roni'nin kullanımına uyuyor mu (Claude iOS uygulaması + Windows laptop, kodlamada başlangıç seviyesi); bağımsız değerlendirme mi var yoksa sadece üretici iddiası mı. Reklamları ve "bedava sınırsız" vaatlerini ayıkla. Birden çok site aynı haberi tekrarlıyorsa bağımsız kanıt sayma. ELEME (16.12.2026): başka bir kanalın tarzını kopyalayan ya da otomatik seri üretim yapan "faceless" akışlar (YouTube'un inauthentic/reused content kurallarına ters), README'sinde ya da adında kripto token/coin adresi olan repolar ve güvenlik taraması (Snyk vb.) başarısız olan skill'ler önerilmez. Başkasının skill'i olduğu gibi kurulmaz: işe yarayan fikir okunur ve Roni'nin kendi skill'lerine uyarlanması önerilir.
 6. En fazla 3 yeni araç önerisi seç. Gerçekten değerli bir şey yoksa "Bu hafta yeni araç önerisi yok" de; sayı doldurmak için zayıf öneri yapma.
 7. Yöntem notlarına bu haftanın derslerini ekle (kısa).
 

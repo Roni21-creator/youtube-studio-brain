@@ -15,3 +15,9 @@ Skill'ler:
 Zamanlanmış turlar:
 - İçerik turu: kara delik 1. sıraya ("Sistemimize bir kara delik girerse", Roni 15.12.2026), liste 16 başlık; yeni B2 aşaması: taslağı yazmamış ayrı bir tur denetler; skill'ler yüklenir, özet kurallar yedek olarak kalır.
 - Shorts turu: günde 1 (23:23 Berlin); her tur önce önceki Short'u bağımsız denetler, geçerse yenisini yazar, geçmezse düzeltir.
+
+## 16.12.2026 (2): GitHub taraması sonrası
+
+- Haftalık araç keşfi turu: eleme kuralı (kanal tarzı kopyalayan faceless akışlar, kripto token'lı repolar, güvenlik taraması başarısız skill'ler önerilmez; başkasının skill'i kurulmaz, uyarlanır).
+- Drive "Kurulum Listesi - PC gelince" v2.2: 56. madde AI Movie Studio 2; J bölümüne iki ret satırı.
+- Önerilen skill düzenlemeleri (Roni kaydedince buraya işlenecek): anlatim-metni-yazimi ilk 30 saniye yapısı ve çapa; protokolde yayın paketi ve Adım 4 (yayından sonra izleyici tutma tanısı). Kaynak fikir: agricidaniel/claude-youtube (MIT).

@@ -1,7 +1,7 @@
-# Haftalık araç ve teknik keşfi
+# Araç ve teknik keşfi (ayda 2)
 
 - Zamanlanmış görev id: trig_01TMAfXxDQwjksk7gkXL2pg4
-- Zaman: her cumartesi 09:40 (Europe/Berlin)
+- Zaman: her ayın 1 ve 15inde 09:40 (Europe/Berlin; 16.12.2026 ayda 2ye indirildi)
 - Son güncelleme: 16.12.2026 (5. adıma eleme kuralı eklendi)
 
 ## Talimat

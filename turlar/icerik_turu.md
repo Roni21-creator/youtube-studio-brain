@@ -1,7 +1,7 @@
-# The ChronoSophia içerik turu: ilk 16 başlık (günde 2 tur)
+# The ChronoSophia içerik turu: ilk 16 başlık (günde 1 tur)
 
 - Zamanlanmış görev id: trig_018W7aprv8Qkj5rpXHaYu8Tn
-- Zaman: her gün 09:37 ve 20:37 (Europe/Berlin)
+- Zaman: her gün 20:37 (Europe/Berlin; 16.12.2026 günde 1e indirildi)
 - Son güncelleme: 16.12.2026
 
 ## Talimat

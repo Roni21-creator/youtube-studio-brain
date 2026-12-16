@@ -1,7 +1,7 @@
-# The ChronoSophia Shorts turu (günde 1)
+# The ChronoSophia Shorts turu (günde 2)
 
 - Zamanlanmış görev id: trig_01ACZwhPKZYr1PUtEGz2ejfb
-- Zaman: her gün 23:23 (Europe/Berlin)
+- Zaman: her gün 14:23 ve 23:23 (Europe/Berlin; 16.12.2026 günde 2ye çıkarıldı)
 - Geçmiş: 13.12.2026 günde 5 tur olarak kuruldu; 15.12.2026 kota yüzünden durduruldu; 16.12.2026 günde 1 tur olarak yeniden açıldı.
 
 ## Talimat

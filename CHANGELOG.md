@@ -21,3 +21,7 @@ Zamanlanmış turlar:
 - Haftalık araç keşfi turu: eleme kuralı (kanal tarzı kopyalayan faceless akışlar, kripto token'lı repolar, güvenlik taraması başarısız skill'ler önerilmez; başkasının skill'i kurulmaz, uyarlanır).
 - Drive "Kurulum Listesi - PC gelince" v2.2: 56. madde AI Movie Studio 2; J bölümüne iki ret satırı.
 - Önerilen skill düzenlemeleri (Roni kaydedince buraya işlenecek): anlatim-metni-yazimi ilk 30 saniye yapısı ve çapa; protokolde yayın paketi ve Adım 4 (yayından sonra izleyici tutma tanısı). Kaynak fikir: agricidaniel/claude-youtube (MIT).
+
+## 16.12.2026 (3): Tur sıklıkları
+
+- Belgesel turu günde 1 (20:37), Shorts turu günde 2 (14:23, 23:23), araç keşfi ayda 2 (1 ve 15inde 09:40). Roni kararı.

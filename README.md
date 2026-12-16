@@ -7,6 +7,14 @@ Asıl çalışan kopyalar claude.ai hesabındadır (skill'ler ve zamanlanmış g
 ## Klasörler
 
 - `skills/` : Roni'nin 8 skill'i, her biri kendi klasöründe `SKILL.md` olarak.
+  - `youtube-guvenli-icerik-protokolu` : her video projesinin 3 adımlı ana akışı (risk analizi, senaryo, yayın öncesi kontrol)
+  - `youtube-uyumluluk-denetcisi` : telif, YPP özgünlük ve reklam uygunluğu denetimi; kanalın tek kalite cetveli (4 kapı + 100 puan, eşik 85)
+  - `anlatim-metni-yazimi` : anlatım metni kuralları (tek omurga, kanca, merak halkaları, yasak kalıplar, Türkçe → İngilizce → dublaj akışı)
+  - `turkce-dublaj-uyarlama` : süresi eşleştirilmiş dublaj metni
+  - `sinematografi-sahne-karari` : olaya göre plan, açı, hareket, lens, ışık seçimi
+  - `chronoverse-short-sahne-yonetmeni` : Short'lar için 9:16 çekim listesi ve görsel tarifleri
+  - `yeni-konu-degerlendirme` : yeni konuyu araştırıp kataloğa yerleştirme
+  - `drive-dosya-ve-onay-duzeni` : dosya adı, sürüm, onay durumu, karar ve devir notları
 - `turlar/` : zamanlanmış görevlerin talimatları (her tur sıfırdan başlayan ayrı bir oturumdur).
 - `CHANGELOG.md` : neyin, ne zaman, neden değiştiği.
 
